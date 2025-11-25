@@ -1,0 +1,33 @@
+# Compiled files
+target/
+*.class
+*.jar
+
+# Dependency libraries
+lib/
+*.jar
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Database files (optional - comment out if you want to keep saved games)
+*.db
+
+# Maven repository (if exists)
+.m2/
+
+# Tools directory (contains Maven installation)
+tools/
+
+# Essential executables tools (contains Maven copy)
+essential-executables/tools/
