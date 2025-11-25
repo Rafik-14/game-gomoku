@@ -1,0 +1,201 @@
+# Gomoku Game Defense Presentation Notes
+
+## 1. Design Patterns (5 points)
+
+### Strategy Pattern
+- Abstract Player class with concrete HumanPlayer and AIPlayer implementations
+- GameController treats all players uniformly through polymorphism
+- Easy to add new player types without changing GameController
+
+Example:
+```java
+// Abstract base class
+public abstract class Player {
+    public abstract Move makeMove(Board board);
+}
+
+// Concrete implementations
+public class HumanPlayer extends Player { /* Manual input */ }
+public class AIPlayer extends Player { /* Random moves */ }
+
+// Polymorphic usage in GameController
+Player currentPlayer; // Can be HumanPlayer or AIPlayer
+Move move = currentPlayer.makeMove(board); // Polymorphic call
+```
+
+### Memento Pattern
+- BoardMemento stores board state for save/load functionality
+- Preserves encapsulation - board state remains private
+- DatabaseManager acts as caretaker for persistence
+
+Example:
+```java
+// Originator
+public class Board {
+    public BoardMemento saveState() {
+        return new BoardMemento(this);
+    }
+    
+    public void restoreState(BoardMemento memento) {
+        // Restore board state
+    }
+}
+
+// Memento
+public class BoardMemento {
+    private final CellState[][] grid;
+}
+```
+
+### Singleton Pattern
+- DatabaseManager uses single instance for efficient resource usage
+- One database connection instead of multiple connections
+
+Example:
+```java
+public class DatabaseManager {
+    private Connection connection; // Single instance
+    
+    public void initialize() {
+        if (connection == null) {
+            connection = DriverManager.getConnection(...);
+        }
+    }
+}
+```
+
+## 2. Saving to Relational DB (5 points)
+
+### SQLite Database
+- Embedded, file-based database (gomoku_boards.db)
+- No separate server needed - perfect for desktop app
+- SQL injection prevention through PreparedStatement
+
+### Schema
+- Boards table: game_id, rows, cols, grid_data (serialized)
+- Moves table: move history with foreign key relationship
+
+Example:
+```java
+// PreparedStatement prevents SQL injection
+PreparedStatement stmt = conn.prepareStatement(
+    "INSERT INTO boards (game_id, rows, cols) VALUES (?, ?, ?)"
+);
+stmt.setString(1, gameId);
+stmt.setInt(2, rows);
+stmt.setInt(3, cols);
+```
+
+## 3. Tested Correctness (15 points)
+
+### Test Coverage: 29 tests
+- BoardTest.java: 6 tests (initialization, placement, memento)
+- GameRulesTest.java: 8 tests (win detection in all directions)
+- PlayerTest.java: 8 tests (AI moves, human input)
+- GameControllerTest.java: 7 tests (game flow, integration)
+
+### Testing Best Practices
+- Arrange-Act-Assert pattern
+- Parameterized tests for efficiency
+- Mock objects for isolation
+- Edge case coverage
+
+Example:
+```java
+@Test
+void testHorizontalWin() {
+    // ARRANGE
+    for (int i = 0; i < 5; i++) {
+        board.placeStone(5, i, CellState.BLACK);
+    }
+    
+    // ACT
+    boolean won = rules.checkWin(board, 5, 2, CellState.BLACK);
+    
+    // ASSERT
+    assertTrue(won);
+}
+```
+
+## 4. Correct Gameplay (10 points)
+
+### Core Rules
+- 15×15 board (configurable)
+- Human (Black) vs AI (White)
+- Win by getting 5 stones in a row (any direction)
+- Turn-based gameplay with validation
+
+### Game Flow
+1. Initialize board
+2. Players alternate turns
+3. Validate moves
+4. Check win/draw after each move
+5. Save to database when game ends
+
+Example:
+```java
+// Move validation in Board class
+public boolean placeStone(Move move) {
+    int r = move.row();
+    int c = move.col();
+    if (isValidCoordinate(r, c) && boardState[r][c] == CellState.EMPTY) {
+        boardState[r][c] = move.stone();
+        return true;
+    }
+    return false;
+}
+```
+
+## 5. Quality of OO Implementation (20 points)
+
+### OOP Principles
+- Encapsulation: Private fields with controlled access
+- Inheritance: Abstract Player class with concrete implementations
+- Polymorphism: Uniform treatment of different player types
+- Single Responsibility: Each class has one clear purpose
+
+### Key Classes
+- Board: Manages game state
+- GameRules: Win detection algorithms
+- GameController: Coordinates game flow
+- DatabaseManager: Handles persistence
+
+Example:
+```java
+// Encapsulation in Board class
+private final CellState[][] boardState; // Private field
+
+public CellState getCellState(int row, int col) {
+    // Controlled access with validation
+    if (isValidCoordinate(row, col)) {
+        return boardState[row][col];
+    }
+    return CellState.EMPTY;
+}
+```
+
+## 6. Git and Maven (5 points)
+
+### Maven Commands
+- mvn clean compile
+- mvn test
+- mvn package
+
+### Project Structure
+- Standard Maven layout (src/main/java, src/test/java)
+- pom.xml for dependencies (SLF4J, SQLite, JUnit)
+
+Example pom.xml dependencies:
+```xml
+<dependencies>
+    <dependency>
+        <groupId>org.slf4j</groupId>
+        <artifactId>slf4j-api</artifactId>
+        <version>2.0.7</version>
+    </dependency>
+    <dependency>
+        <groupId>org.xerial</groupId>
+        <artifactId>sqlite-jdbc</artifactId>
+        <version>3.43.0.0</version>
+    </dependency>
+</dependencies>

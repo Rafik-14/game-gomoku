@@ -1,0 +1,500 @@
+2025-11-23 22:45:15.228 [main] INFO  com.gomoku.game.GameController - Board edited: Stone X placed at (3, 3)
+2025-11-23 22:45:15.244 [main] INFO  com.gomoku.game.GameController - Board edited: Stone O placed at (4, 4)
+2025-11-23 22:45:15.261 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-23 22:45:15.261 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-23 22:45:15.269 [main] WARN  com.gomoku.game.GameController - Invalid or occupied cell selected: (16, 1)
+2025-11-23 22:45:15.285 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-23 22:45:15.285 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-23 22:45:15.285 [main] INFO  com.gomoku.game.GameController - Move made: White at (1, 2)
+2025-11-23 22:45:15.285 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-23 22:45:15.285 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 3)
+2025-11-23 22:45:15.285 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-23 22:45:15.285 [main] INFO  com.gomoku.game.GameController - Move made: White at (1, 4)
+2025-11-23 22:45:15.285 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-23 22:45:15.285 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 5)
+2025-11-23 22:45:15.285 [main] INFO  com.gomoku.game.GameController - Game Over: Black wins!
+2025-11-23 22:45:15.285 [main] WARN  com.gomoku.game.GameController - Attempted to play a turn when the game is already over: BLACK_WINS
+2025-11-23 22:45:15.301 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-23 22:45:15.301 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-23 22:45:15.301 [main] INFO  com.gomoku.game.GameController - Move made: White at (1, 2)
+2025-11-23 22:45:15.301 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-23 22:45:15.301 [main] INFO  com.gomoku.game.GameController - Move made: Black at (2, 1)
+2025-11-23 22:45:15.301 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-23 22:45:15.301 [main] INFO  com.gomoku.game.GameController - Move made: White at (2, 2)
+2025-11-23 22:45:15.301 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-23 22:45:15.316 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-23 22:45:15.316 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-23 22:45:15.316 [main] WARN  com.gomoku.game.GameController - Invalid or occupied cell selected: (1, 1)
+2025-11-23 22:45:50.651 [main] INFO  com.gomoku.Main - Gomoku application starting...
+2025-11-23 22:45:51.661 [main] INFO  com.gomoku.database.DatabaseManager - Database initialized successfully.
+2025-11-23 22:46:08.569 [main] INFO  com.gomoku.Main - Gomoku application starting...
+2025-11-23 22:46:08.838 [main] INFO  com.gomoku.database.DatabaseManager - Database initialized successfully.
+2025-11-23 22:46:08.851 [main] INFO  com.gomoku.ui.CommandInterface - Game initialized with a 15x15 board. Human (X) vs AI (O).
+2025-11-23 22:50:35.667 [main] INFO  com.gomoku.Main - Gomoku application starting...
+2025-11-23 22:50:35.917 [main] INFO  com.gomoku.database.DatabaseManager - Database initialized successfully.
+2025-11-23 22:50:35.934 [main] INFO  com.gomoku.ui.CommandInterface - Game initialized with a 15x15 board. Human (X) vs AI (O).
+2025-11-23 22:51:40.388 [main] INFO  com.gomoku.Main - Gomoku application starting...
+2025-11-23 22:51:40.616 [main] INFO  com.gomoku.database.DatabaseManager - Database initialized successfully.
+2025-11-23 22:51:40.636 [main] INFO  com.gomoku.ui.CommandInterface - Game initialized with a 15x15 board. Human (X) vs AI (O).
+2025-11-23 22:51:40.636 [main] ERROR com.gomoku.ui.CommandInterface - An error occurred during command execution: No line found
+2025-11-23 22:54:50.789 [main] INFO  com.gomoku.Main - Gomoku application starting...
+2025-11-23 22:54:51.238 [main] INFO  com.gomoku.database.DatabaseManager - Database initialized successfully.
+2025-11-23 22:54:51.254 [main] INFO  com.gomoku.ui.CommandInterface - Game initialized with a 15x15 board. Human (X) vs AI (O).
+2025-11-23 22:56:37.896 [main] INFO  com.gomoku.Main - Gomoku application starting...
+2025-11-23 22:56:38.105 [main] INFO  com.gomoku.database.DatabaseManager - Database initialized successfully.
+2025-11-23 22:56:52.862 [main] INFO  com.gomoku.Main - Gomoku application starting...
+2025-11-23 22:56:53.132 [main] INFO  com.gomoku.database.DatabaseManager - Database initialized successfully.
+2025-11-23 22:56:53.144 [main] INFO  com.gomoku.ui.CommandInterface - Game initialized with a 15x15 board. Human (X) vs AI (O).
+2025-11-23 22:57:12.201 [main] INFO  com.gomoku.game.GameController - Board edited: Stone X placed at (3, 3)
+2025-11-23 22:57:12.217 [main] INFO  com.gomoku.game.GameController - Board edited: Stone O placed at (4, 4)
+2025-11-23 22:57:12.217 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-23 22:57:12.217 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-23 22:57:12.233 [main] WARN  com.gomoku.game.GameController - Invalid or occupied cell selected: (16, 1)
+2025-11-23 22:57:12.233 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-23 22:57:12.233 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-23 22:57:12.233 [main] INFO  com.gomoku.game.GameController - Move made: White at (1, 2)
+2025-11-23 22:57:12.233 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-23 22:57:12.233 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 3)
+2025-11-23 22:57:12.233 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-23 22:57:12.233 [main] INFO  com.gomoku.game.GameController - Move made: White at (1, 4)
+2025-11-23 22:57:12.233 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-23 22:57:12.233 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 5)
+2025-11-23 22:57:12.233 [main] INFO  com.gomoku.game.GameController - Game Over: Black wins!
+2025-11-23 22:57:12.233 [main] WARN  com.gomoku.game.GameController - Attempted to play a turn when the game is already over: BLACK_WINS
+2025-11-23 22:57:12.248 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-23 22:57:12.248 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-23 22:57:12.248 [main] INFO  com.gomoku.game.GameController - Move made: White at (1, 2)
+2025-11-23 22:57:12.248 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-23 22:57:12.248 [main] INFO  com.gomoku.game.GameController - Move made: Black at (2, 1)
+2025-11-23 22:57:12.248 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-23 22:57:12.248 [main] INFO  com.gomoku.game.GameController - Move made: White at (2, 2)
+2025-11-23 22:57:12.248 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-23 22:57:12.259 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-23 22:57:12.259 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-23 22:57:12.259 [main] WARN  com.gomoku.game.GameController - Invalid or occupied cell selected: (1, 1)
+2025-11-24 17:12:30.228 [main] INFO  com.gomoku.game.GameController - Board edited: Stone X placed at (3, 3)
+2025-11-24 17:12:30.238 [main] INFO  com.gomoku.game.GameController - Board edited: Stone O placed at (4, 4)
+2025-11-24 17:12:30.246 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-24 17:12:30.246 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:12:30.249 [main] WARN  com.gomoku.game.GameController - Invalid or occupied cell selected: (16, 1)
+2025-11-24 17:12:30.249 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-24 17:12:30.249 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:12:30.249 [main] INFO  com.gomoku.game.GameController - Move made: White at (1, 2)
+2025-11-24 17:12:30.256 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-24 17:12:30.256 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 3)
+2025-11-24 17:12:30.256 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:12:30.256 [main] INFO  com.gomoku.game.GameController - Move made: White at (1, 4)
+2025-11-24 17:12:30.256 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-24 17:12:30.256 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 5)
+2025-11-24 17:12:30.256 [main] INFO  com.gomoku.game.GameController - Game Over: Black wins!
+2025-11-24 17:12:30.256 [main] WARN  com.gomoku.game.GameController - Attempted to play a turn when the game is already over: BLACK_WINS
+2025-11-24 17:12:30.261 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-24 17:12:30.261 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:12:30.261 [main] INFO  com.gomoku.game.GameController - Move made: White at (1, 2)
+2025-11-24 17:12:30.261 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-24 17:12:30.264 [main] INFO  com.gomoku.game.GameController - Move made: Black at (2, 1)
+2025-11-24 17:12:30.264 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:12:30.264 [main] INFO  com.gomoku.game.GameController - Move made: White at (2, 2)
+2025-11-24 17:12:30.264 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-24 17:12:30.269 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-24 17:12:30.269 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:12:30.269 [main] WARN  com.gomoku.game.GameController - Invalid or occupied cell selected: (1, 1)
+2025-11-24 17:12:49.031 [main] INFO  com.gomoku.game.GameController - Board edited: Stone X placed at (3, 3)
+2025-11-24 17:12:49.045 [main] INFO  com.gomoku.game.GameController - Board edited: Stone O placed at (4, 4)
+2025-11-24 17:12:49.045 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-24 17:12:49.045 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:12:49.062 [main] WARN  com.gomoku.game.GameController - Invalid or occupied cell selected: (16, 1)
+2025-11-24 17:12:49.062 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-24 17:12:49.062 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:12:49.062 [main] INFO  com.gomoku.game.GameController - Move made: White at (1, 2)
+2025-11-24 17:12:49.062 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-24 17:12:49.062 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 3)
+2025-11-24 17:12:49.062 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:12:49.062 [main] INFO  com.gomoku.game.GameController - Move made: White at (1, 4)
+2025-11-24 17:12:49.062 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-24 17:12:49.062 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 5)
+2025-11-24 17:12:49.062 [main] INFO  com.gomoku.game.GameController - Game Over: Black wins!
+2025-11-24 17:12:49.062 [main] WARN  com.gomoku.game.GameController - Attempted to play a turn when the game is already over: BLACK_WINS
+2025-11-24 17:12:49.073 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-24 17:12:49.073 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:12:49.073 [main] INFO  com.gomoku.game.GameController - Move made: White at (1, 2)
+2025-11-24 17:12:49.077 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-24 17:12:49.077 [main] INFO  com.gomoku.game.GameController - Move made: Black at (2, 1)
+2025-11-24 17:12:49.077 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:12:49.077 [main] INFO  com.gomoku.game.GameController - Move made: White at (2, 2)
+2025-11-24 17:12:49.077 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-24 17:12:49.077 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-24 17:12:49.077 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:12:49.077 [main] WARN  com.gomoku.game.GameController - Invalid or occupied cell selected: (1, 1)
+2025-11-24 17:13:24.362 [main] INFO  com.gomoku.Main - Gomoku application starting...
+2025-11-24 17:13:24.600 [main] INFO  com.gomoku.database.DatabaseManager - Database initialized successfully.
+2025-11-24 17:16:59.263 [main] INFO  com.gomoku.Main - Gomoku application starting...
+2025-11-24 17:16:59.500 [main] INFO  com.gomoku.database.DatabaseManager - Database initialized successfully.
+2025-11-24 17:16:59.515 [main] INFO  com.gomoku.ui.CommandInterface - Game initialized with a 15x15 board. Human (X) vs AI (O).
+2025-11-24 17:19:57.152 [main] INFO  com.gomoku.game.GameController - Board edited: Stone X placed at (3, 3)
+2025-11-24 17:19:57.159 [main] INFO  com.gomoku.game.GameController - Board edited: Stone O placed at (4, 4)
+2025-11-24 17:19:57.159 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-24 17:19:57.159 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:19:57.175 [main] WARN  com.gomoku.game.GameController - Invalid or occupied cell selected: (16, 1)
+2025-11-24 17:19:57.175 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-24 17:19:57.175 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:19:57.175 [main] INFO  com.gomoku.game.GameController - Move made: White at (1, 2)
+2025-11-24 17:19:57.175 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-24 17:19:57.175 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 3)
+2025-11-24 17:19:57.175 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:19:57.175 [main] INFO  com.gomoku.game.GameController - Move made: White at (1, 4)
+2025-11-24 17:19:57.175 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-24 17:19:57.175 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 5)
+2025-11-24 17:19:57.189 [main] INFO  com.gomoku.game.GameController - Game Over: Black wins!
+2025-11-24 17:19:57.189 [main] WARN  com.gomoku.game.GameController - Attempted to play a turn when the game is already over: BLACK_WINS
+2025-11-24 17:19:57.195 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-24 17:19:57.195 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:19:57.195 [main] INFO  com.gomoku.game.GameController - Move made: White at (1, 2)
+2025-11-24 17:19:57.195 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-24 17:19:57.196 [main] INFO  com.gomoku.game.GameController - Move made: Black at (2, 1)
+2025-11-24 17:19:57.196 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:19:57.196 [main] INFO  com.gomoku.game.GameController - Move made: White at (2, 2)
+2025-11-24 17:19:57.196 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-24 17:19:57.201 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-24 17:19:57.201 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:19:57.201 [main] WARN  com.gomoku.game.GameController - Invalid or occupied cell selected: (1, 1)
+2025-11-24 17:21:29.079 [main] INFO  com.gomoku.Main - Gomoku application starting...
+2025-11-24 17:21:29.329 [main] INFO  com.gomoku.database.DatabaseManager - Database initialized successfully.
+2025-11-24 17:21:41.415 [main] INFO  com.gomoku.Main - Gomoku application starting...
+2025-11-24 17:21:41.632 [main] INFO  com.gomoku.database.DatabaseManager - Database initialized successfully.
+2025-11-24 17:21:41.648 [main] INFO  com.gomoku.ui.CommandInterface - Game initialized with a 15x15 board. Human (X) vs AI (O).
+2025-11-24 17:29:07.495 [main] INFO  com.gomoku.game.GameController - Board edited: Stone X placed at (3, 3)
+2025-11-24 17:29:07.495 [main] INFO  com.gomoku.game.GameController - Board edited: Stone O placed at (4, 4)
+2025-11-24 17:29:07.511 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-24 17:29:07.511 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:29:07.518 [main] WARN  com.gomoku.game.GameController - Invalid or occupied cell selected: (16, 1)
+2025-11-24 17:29:07.526 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-24 17:29:07.527 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:29:07.527 [main] INFO  com.gomoku.game.GameController - Move made: White at (1, 2)
+2025-11-24 17:29:07.528 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-24 17:29:07.528 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 3)
+2025-11-24 17:29:07.528 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:29:07.529 [main] INFO  com.gomoku.game.GameController - Move made: White at (1, 4)
+2025-11-24 17:29:07.529 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-24 17:29:07.529 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 5)
+2025-11-24 17:29:07.531 [main] INFO  com.gomoku.game.GameController - Game Over: Black wins!
+2025-11-24 17:29:07.532 [main] WARN  com.gomoku.game.GameController - Attempted to play a turn when the game is already over: BLACK_WINS
+2025-11-24 17:29:07.537 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-24 17:29:07.537 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:29:07.537 [main] INFO  com.gomoku.game.GameController - Move made: White at (1, 2)
+2025-11-24 17:29:07.538 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-24 17:29:07.538 [main] INFO  com.gomoku.game.GameController - Move made: Black at (2, 1)
+2025-11-24 17:29:07.538 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:29:07.538 [main] INFO  com.gomoku.game.GameController - Move made: White at (2, 2)
+2025-11-24 17:29:07.538 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-24 17:29:07.542 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-24 17:29:07.542 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:29:07.543 [main] WARN  com.gomoku.game.GameController - Invalid or occupied cell selected: (1, 1)
+2025-11-24 17:44:37.295 [main] INFO  com.gomoku.Main - Gomoku application starting...
+2025-11-24 17:44:37.655 [main] INFO  com.gomoku.database.DatabaseManager - Database initialized successfully.
+2025-11-24 17:47:04.936 [main] INFO  com.gomoku.game.GameController - Board edited: Stone X placed at (3, 3)
+2025-11-24 17:47:04.952 [main] INFO  com.gomoku.game.GameController - Board edited: Stone O placed at (4, 4)
+2025-11-24 17:47:04.968 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-24 17:47:04.968 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:47:04.981 [main] WARN  com.gomoku.game.GameController - Invalid or occupied cell selected: (16, 1)
+2025-11-24 17:47:04.984 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-24 17:47:04.984 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:47:04.984 [main] INFO  com.gomoku.game.GameController - Move made: White at (1, 2)
+2025-11-24 17:47:04.984 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-24 17:47:04.984 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 3)
+2025-11-24 17:47:04.984 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:47:04.984 [main] INFO  com.gomoku.game.GameController - Move made: White at (1, 4)
+2025-11-24 17:47:04.984 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-24 17:47:04.984 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 5)
+2025-11-24 17:47:04.984 [main] INFO  com.gomoku.game.GameController - Game Over: Black wins!
+2025-11-24 17:47:04.984 [main] WARN  com.gomoku.game.GameController - Attempted to play a turn when the game is already over: BLACK_WINS
+2025-11-24 17:47:05.003 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-24 17:47:05.003 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:47:05.003 [main] INFO  com.gomoku.game.GameController - Move made: White at (1, 2)
+2025-11-24 17:47:05.008 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-24 17:47:05.008 [main] INFO  com.gomoku.game.GameController - Move made: Black at (2, 1)
+2025-11-24 17:47:05.008 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:47:05.008 [main] INFO  com.gomoku.game.GameController - Move made: White at (2, 2)
+2025-11-24 17:47:05.008 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-24 17:47:05.015 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-24 17:47:05.018 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-24 17:47:05.018 [main] WARN  com.gomoku.game.GameController - Invalid or occupied cell selected: (1, 1)
+2025-11-24 17:47:30.786 [main] INFO  com.gomoku.Main - Gomoku application starting...
+2025-11-24 17:47:31.015 [main] INFO  com.gomoku.database.DatabaseManager - Database initialized successfully.
+2025-11-24 17:47:31.020 [main] INFO  com.gomoku.ui.CommandInterface - Game initialized with a 15x15 board. Human (X) vs AI (O).
+2025-11-25 08:20:50.841 [main] INFO  com.gomoku.game.GameController - Board edited: Stone X placed at (3, 3)
+2025-11-25 08:20:50.841 [main] INFO  com.gomoku.game.GameController - Board edited: Stone O placed at (4, 4)
+2025-11-25 08:20:50.861 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-25 08:20:50.861 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-25 08:20:50.866 [main] WARN  com.gomoku.game.GameController - Invalid or occupied cell selected: (16, 1)
+2025-11-25 08:20:50.871 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-25 08:20:50.871 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-25 08:20:50.871 [main] INFO  com.gomoku.game.GameController - Move made: White at (1, 2)
+2025-11-25 08:20:50.871 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-25 08:20:50.871 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 3)
+2025-11-25 08:20:50.871 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-25 08:20:50.871 [main] INFO  com.gomoku.game.GameController - Move made: White at (1, 4)
+2025-11-25 08:20:50.871 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-25 08:20:50.871 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 5)
+2025-11-25 08:20:50.871 [main] INFO  com.gomoku.game.GameController - Game Over: Black wins!
+2025-11-25 08:20:50.871 [main] WARN  com.gomoku.game.GameController - Attempted to play a turn when the game is already over: BLACK_WINS
+2025-11-25 08:20:50.884 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-25 08:20:50.885 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-25 08:20:50.885 [main] INFO  com.gomoku.game.GameController - Move made: White at (1, 2)
+2025-11-25 08:20:50.885 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-25 08:20:50.885 [main] INFO  com.gomoku.game.GameController - Move made: Black at (2, 1)
+2025-11-25 08:20:50.885 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-25 08:20:50.885 [main] INFO  com.gomoku.game.GameController - Move made: White at (2, 2)
+2025-11-25 08:20:50.885 [main] DEBUG com.gomoku.game.GameController - Player switched to Black
+2025-11-25 08:20:50.889 [main] INFO  com.gomoku.game.GameController - Move made: Black at (1, 1)
+2025-11-25 08:20:50.889 [main] DEBUG com.gomoku.game.GameController - Player switched to White
+2025-11-25 08:20:50.889 [main] WARN  com.gomoku.game.GameController - Invalid or occupied cell selected: (1, 1)
+2025-11-25 08:25:02.016 [main] INFO  com.gomoku.Main - Gomoku application starting...
+2025-11-25 08:25:02.363 [main] INFO  com.gomoku.database.DatabaseManager - Database initialized successfully.
+2025-11-25 08:28:38.350 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (4, 7)
+2025-11-25 08:28:38.353 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:28:38.886 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (12, 11)
+2025-11-25 08:28:38.886 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:28:39.564 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (4, 8)
+2025-11-25 08:28:39.564 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:28:40.072 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (11, 6)
+2025-11-25 08:28:40.072 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:28:40.764 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (4, 9)
+2025-11-25 08:28:40.764 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:28:41.287 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (14, 10)
+2025-11-25 08:28:41.287 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:28:41.868 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (4, 10)
+2025-11-25 08:28:41.871 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:28:42.391 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (7, 5)
+2025-11-25 08:28:42.391 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:28:43.162 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (4, 11)
+2025-11-25 08:28:43.165 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Game Over: Human wins!
+2025-11-25 08:28:58.359 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (5, 7)
+2025-11-25 08:28:58.359 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:28:58.883 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (12, 1)
+2025-11-25 08:28:58.883 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:28:59.355 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (6, 8)
+2025-11-25 08:28:59.359 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:28:59.865 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (12, 12)
+2025-11-25 08:28:59.865 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:00.496 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (7, 9)
+2025-11-25 08:29:00.496 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:01.002 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (8, 9)
+2025-11-25 08:29:01.002 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:01.522 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (8, 11)
+2025-11-25 08:29:01.522 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:02.032 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (14, 13)
+2025-11-25 08:29:02.033 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:03.024 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (8, 10)
+2025-11-25 08:29:03.026 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:03.545 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (15, 3)
+2025-11-25 08:29:03.545 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:04.206 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (9, 11)
+2025-11-25 08:29:04.206 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Game Over: Human wins!
+2025-11-25 08:29:13.279 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (4, 4)
+2025-11-25 08:29:13.282 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:13.789 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (15, 12)
+2025-11-25 08:29:13.790 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:14.136 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (4, 7)
+2025-11-25 08:29:14.136 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:14.661 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (8, 9)
+2025-11-25 08:29:14.661 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:14.961 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (6, 6)
+2025-11-25 08:29:14.963 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:15.468 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (6, 2)
+2025-11-25 08:29:15.468 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:15.895 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (8, 7)
+2025-11-25 08:29:15.895 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:16.403 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (10, 9)
+2025-11-25 08:29:16.403 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:16.799 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (8, 5)
+2025-11-25 08:29:16.799 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:17.305 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (9, 6)
+2025-11-25 08:29:17.305 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:17.666 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (11, 6)
+2025-11-25 08:29:17.669 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:18.174 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (7, 13)
+2025-11-25 08:29:18.174 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:18.647 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (10, 12)
+2025-11-25 08:29:18.647 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:19.156 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (1, 5)
+2025-11-25 08:29:19.156 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:19.552 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (5, 9)
+2025-11-25 08:29:19.552 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:20.079 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (6, 1)
+2025-11-25 08:29:20.080 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:20.411 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (3, 13)
+2025-11-25 08:29:20.411 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:20.920 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (9, 12)
+2025-11-25 08:29:20.920 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:21.300 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (2, 10)
+2025-11-25 08:29:21.300 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:21.808 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (7, 7)
+2025-11-25 08:29:21.808 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:22.155 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (14, 8)
+2025-11-25 08:29:22.157 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:22.680 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (6, 5)
+2025-11-25 08:29:22.680 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:23.058 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (11, 4)
+2025-11-25 08:29:23.058 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:23.583 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (7, 11)
+2025-11-25 08:29:23.584 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:23.945 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (12, 11)
+2025-11-25 08:29:23.947 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:24.452 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (1, 2)
+2025-11-25 08:29:24.452 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:24.847 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (12, 9)
+2025-11-25 08:29:24.847 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:25.370 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (9, 1)
+2025-11-25 08:29:25.371 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:25.702 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (12, 5)
+2025-11-25 08:29:25.702 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:26.226 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (3, 3)
+2025-11-25 08:29:26.226 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:26.572 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (14, 4)
+2025-11-25 08:29:26.575 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:27.079 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (5, 1)
+2025-11-25 08:29:27.079 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:27.412 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (13, 6)
+2025-11-25 08:29:27.412 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:27.918 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (2, 11)
+2025-11-25 08:29:27.918 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:28.297 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (10, 8)
+2025-11-25 08:29:28.297 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:28.820 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (3, 4)
+2025-11-25 08:29:28.821 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:29.103 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (7, 12)
+2025-11-25 08:29:29.103 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:29.614 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (13, 14)
+2025-11-25 08:29:29.614 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:29.947 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (5, 12)
+2025-11-25 08:29:29.947 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:30.468 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (9, 8)
+2025-11-25 08:29:30.469 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:30.753 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (5, 13)
+2025-11-25 08:29:30.755 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:31.277 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (7, 4)
+2025-11-25 08:29:31.277 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:31.529 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (8, 13)
+2025-11-25 08:29:31.532 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:32.040 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (3, 15)
+2025-11-25 08:29:32.040 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:32.292 [AWT-EventQueue-0] WARN  com.gomoku.game.GameController - Invalid or occupied cell selected: (8, 13)
+2025-11-25 08:29:33.054 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (10, 13)
+2025-11-25 08:29:33.055 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:33.560 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (9, 7)
+2025-11-25 08:29:33.560 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:33.828 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (11, 13)
+2025-11-25 08:29:33.830 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:34.336 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (15, 7)
+2025-11-25 08:29:34.337 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:34.651 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (11, 11)
+2025-11-25 08:29:34.651 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:35.160 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (11, 10)
+2025-11-25 08:29:35.160 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:35.443 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (10, 10)
+2025-11-25 08:29:35.443 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:35.951 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (4, 5)
+2025-11-25 08:29:35.951 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:36.234 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (12, 7)
+2025-11-25 08:29:36.234 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:36.757 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (15, 3)
+2025-11-25 08:29:36.757 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:37.057 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (12, 8)
+2025-11-25 08:29:37.059 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:37.567 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (1, 1)
+2025-11-25 08:29:37.567 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:37.994 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (14, 10)
+2025-11-25 08:29:37.994 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:38.500 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (3, 7)
+2025-11-25 08:29:38.500 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:38.909 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (14, 12)
+2025-11-25 08:29:38.913 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:39.419 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (5, 3)
+2025-11-25 08:29:39.419 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:39.925 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (14, 13)
+2025-11-25 08:29:39.925 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:40.434 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (9, 15)
+2025-11-25 08:29:40.434 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:41.740 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (15, 15)
+2025-11-25 08:29:41.740 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:42.266 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (11, 14)
+2025-11-25 08:29:42.266 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:42.786 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (15, 14)
+2025-11-25 08:29:42.786 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:43.309 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (6, 8)
+2025-11-25 08:29:43.309 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:43.971 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (15, 13)
+2025-11-25 08:29:43.971 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:44.496 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (7, 6)
+2025-11-25 08:29:44.496 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:45.000 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (15, 10)
+2025-11-25 08:29:45.000 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:45.508 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (1, 7)
+2025-11-25 08:29:45.508 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:46.566 [AWT-EventQueue-0] WARN  com.gomoku.game.GameController - Invalid or occupied cell selected: (15, 10)
+2025-11-25 08:29:47.394 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (15, 11)
+2025-11-25 08:29:47.394 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:47.910 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (14, 1)
+2025-11-25 08:29:47.910 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:48.388 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (15, 8)
+2025-11-25 08:29:48.391 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:48.901 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (12, 14)
+2025-11-25 08:29:48.902 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:49.314 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (15, 9)
+2025-11-25 08:29:49.316 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:49.841 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (4, 15)
+2025-11-25 08:29:49.841 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:50.378 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (15, 6)
+2025-11-25 08:29:50.378 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:50.889 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (2, 4)
+2025-11-25 08:29:50.889 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:51.315 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (15, 5)
+2025-11-25 08:29:51.316 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:51.821 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (8, 6)
+2025-11-25 08:29:51.821 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:52.309 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (15, 4)
+2025-11-25 08:29:52.309 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:52.832 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (13, 10)
+2025-11-25 08:29:52.832 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:53.416 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (15, 2)
+2025-11-25 08:29:53.416 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:53.942 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (12, 15)
+2025-11-25 08:29:53.943 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:54.273 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (15, 1)
+2025-11-25 08:29:54.273 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:54.799 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (7, 3)
+2025-11-25 08:29:54.799 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:55.429 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (14, 2)
+2025-11-25 08:29:55.429 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:55.952 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (12, 13)
+2025-11-25 08:29:55.952 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:56.285 [AWT-EventQueue-0] WARN  com.gomoku.game.GameController - Invalid or occupied cell selected: (14, 2)
+2025-11-25 08:29:57.538 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (14, 3)
+2025-11-25 08:29:57.538 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:58.046 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (8, 10)
+2025-11-25 08:29:58.046 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:59.041 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (13, 1)
+2025-11-25 08:29:59.041 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:29:59.549 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (11, 1)
+2025-11-25 08:29:59.550 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:29:59.958 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (12, 1)
+2025-11-25 08:29:59.958 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:30:00.484 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (6, 12)
+2025-11-25 08:30:00.484 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:30:01.639 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (10, 1)
+2025-11-25 08:30:01.639 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:30:02.163 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (8, 12)
+2025-11-25 08:30:02.163 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:30:02.697 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (8, 1)
+2025-11-25 08:30:02.697 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:30:03.205 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (6, 13)
+2025-11-25 08:30:03.205 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:30:03.600 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (7, 1)
+2025-11-25 08:30:03.600 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:30:04.122 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (5, 10)
+2025-11-25 08:30:04.122 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
+2025-11-25 08:30:04.973 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: Human at (4, 1)
+2025-11-25 08:30:04.973 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to AI Random
+2025-11-25 08:30:05.497 [AWT-EventQueue-0] INFO  com.gomoku.game.GameController - Move made: AI Random at (14, 5)
+2025-11-25 08:30:05.497 [AWT-EventQueue-0] DEBUG com.gomoku.game.GameController - Player switched to Human
