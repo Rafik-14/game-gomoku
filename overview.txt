@@ -1,0 +1,158 @@
+
+
+1. OVERVIEW
+   The Gomoku game is a strategy board game where two players take turns placing stones on a grid, 
+   with the goal of getting five stones in a row (horizontally, vertically, or diagonally).
+
+2. MAIN COMPONENTS
+
+   2.1 Main.java
+   - Entry point of the application
+   - Initializes the database
+   - Starts either GUI or command-line interface based on arguments
+   - Usage: java com.gomoku.Main [gui]
+
+   2.2 SwingGUI.java (UI Package)
+   - Graphical user interface using Java Swing
+   - Features:
+     * Interactive game board with mouse click support
+     * Menu system (New Game, Exit)
+     * Control panel (New Game button, Save/Load functionality)
+     * Status display showing current player
+     * Visual representation of stones (Black for Human, White for AI)
+
+   2.3 CommandInterface.java (UI Package)
+   - Command-line interface for text-based interaction
+   - Processes user commands (play, edit, new, save, load, help, quit)
+
+   2.4 GameController.java (Game Package)
+   - Central controller managing game flow
+   - Coordinates between UI, players, board, and database
+   - Implements game rules and win detection
+   - Manages player turns and game state
+
+   2.5 GameRules.java (Game Package)
+   - Implements win condition detection (5 in a row)
+   - Checks horizontal, vertical, and diagonal directions
+   - Detects draw conditions (full board)
+
+   2.6 GameState.java (Game Package)
+   - Enum representing game states: IN_PROGRESS, BLACK_WINS, WHITE_WINS, DRAW
+
+   2.7 Board.java (Model Package)
+   - Represents the game board grid
+   - Manages stone placement and cell states
+   - Implements Memento pattern for save/load functionality
+
+   2.8 BoardMemento.java (Model Package)
+   - Memento class for saving/restoring board state
+   - Part of the Memento design pattern implementation
+
+   2.9 CellState.java (Model Package)
+   - Enum representing cell states: EMPTY, BLACK, WHITE
+
+   2.10 Move.java (Model Package)
+   - Immutable class representing a move (row, col, stone)
+
+   2.11 Player.java (Player Package)
+   - Abstract base class for players
+   - Defines makeMove() method that subclasses must implement
+
+   2.12 HumanPlayer.java (Player Package)
+   - Implementation for human player
+   - In GUI mode, moves are handled directly by the UI
+   - In CLI mode, prompts user for input
+
+   2.13 AIPlayer.java (Player Package)
+   - Implementation for computer player
+   - Makes random valid moves from available positions
+
+   2.14 DatabaseManager.java (Database Package)
+   - Manages SQLite database connection
+   - Handles saving/loading board states
+   - Uses Memento pattern for persistence
+
+3. KEY FEATURES
+
+   3.1 Game Mechanics
+   - 15x15 board by default (configurable)
+   - Human (Black) vs AI (White)
+   - Win by getting 5 stones in a row
+   - Draw when board is full with no winner
+
+   3.2 Save/Load System
+   - Save current game state with custom name
+   - Load previously saved games
+   - Uses SQLite database for persistence
+   - Limitation: Always restores to Human's turn
+
+   3.3 UI Features
+   - Visual board with yellow background
+   - Black and white stones
+   - Status messages
+   - Responsive design that works with different board sizes
+
+4. DESIGN PATTERNS USED
+
+   4.1 Strategy Pattern
+   - Player interface allows different player implementations
+   - HumanPlayer and AIPlayer implement the same interface
+
+   4.2 Memento Pattern
+   - Board can save and restore its state
+   - Used for save/load functionality
+
+   4.3 MVC Pattern
+   - Model: Board, CellState, Move
+   - View: SwingGUI, CommandInterface
+   - Controller: GameController
+
+5. HOW TO RUN
+
+   5.1 Desktop Icon
+   - Double-click "Gomoku-Game.bat" on desktop
+   - Launches the GUI version directly
+
+   5.2 Command Line
+   - Compile: build.bat
+   - Run GUI: run-gui.bat or java -cp "target/classes;lib/*" com.gomoku.Main gui
+   - Run CLI: run-cli.bat or java -cp "target/classes;lib/*" com.gomoku.Main
+
+6. TECHNICAL DETAILS
+
+   6.1 Dependencies
+   - Java 17+
+   - SLF4J for logging
+   - SQLite JDBC for database
+   - JUnit 5 for testing
+
+   6.2 Database
+   - SQLite file: gomoku_boards.db
+   - Table: boards (name, rows, cols, state)
+   - State stored as serialized string
+
+   6.3 Testing
+   - Unit tests for Board, GameRules, and Player classes
+   - Test coverage for win conditions, edge cases, and functionality
+
+
+   7 Key Points
+
+   - Clean separation of concerns (MVC architecture)
+   - Design patterns implementation
+   - Persistence with SQLite
+   - Both GUI and CLI interfaces
+   - Comprehensive test suite
+
+   7.2 Demo Suggestions
+   - Show both GUI and CLI versions
+   - Demonstrate saving and loading a game
+   - Play a few moves to show win detection
+   - Show the database file with saved games
+
+   7.3 Code Quality Features
+   - Proper error handling
+   - Logging with SLF4J
+   - Clear method and variable names
+   - Consistent code formatting
+   - Comprehensive JavaDoc comments
