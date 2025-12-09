@@ -1,0 +1,166 @@
+# Gomoku Game - Detailed Class Descriptions
+
+## Main Application Classes
+
+### com.gomoku.Main
+The entry point of the entire application that orchestrates the initialization process and determines which interface to launch. This class:
+- Parses command-line arguments to decide between GUI and CLI modes
+- Initializes the database connection through DatabaseManager
+- Creates and configures the primary game components
+- Launches either the graphical interface (SwingGUI) or command-line interface (CommandInterface)
+- Handles any startup exceptions and ensures proper resource cleanup
+
+## Model Classes (com.gomoku.model)
+
+### Board
+The core model class representing the Gomoku game board with comprehensive state management capabilities. Key responsibilities include:
+- Initializing a 15x15 grid (standard Gomoku size) with all cells set to EMPTY state
+- Managing stone placement operations with validation to prevent illegal moves
+- Providing thread-safe access to cell states through synchronized methods
+- Implementing coordinate validation to ensure all moves are within board boundaries
+- Supporting the Memento pattern for save/load functionality through saveState() and restoreState() methods
+- Offering utility methods for board inspection such as isFull() and getBoardState()
+- Maintaining encapsulation by returning defensive copies of internal state when necessary
+
+### BoardMemento
+An implementation of the Memento design pattern specifically tailored for capturing and restoring board states. This class:
+- Stores an immutable snapshot of the board's cell states at a specific moment
+- Preserves encapsulation by not exposing direct references to the board's internal state
+- Implements deep copying to ensure saved states are not affected by subsequent board modifications
+- Provides access methods to retrieve board dimensions and the saved state array
+- Works in conjunction with Board class to enable undo/redo functionality and persistent storage
+- Maintains data integrity through private fields and controlled access methods
+
+### CellState
+An enumeration defining the possible states each cell on the Gomoku board can have:
+- EMPTY: Represents an unoccupied cell with no stone placed (default initial state)
+- BLACK: Indicates a cell occupied by a black stone (typically the human player)
+- WHITE: Indicates a cell occupied by a white stone (typically the AI player)
+- This enum is extensively used throughout the application for state checks, display logic, and move validation
+
+### Move
+An immutable data class representing a single player action with complete positional information:
+- Encapsulates row and column coordinates (0-indexed) specifying the target cell
+- Stores the stone type (BLACK or WHITE) to be placed at the specified position
+- Provides getter methods for accessing the move details without modification risk
+- Implements proper equals() and hashCode() methods for reliable collection storage
+- Designed to be immutable to ensure thread safety and prevent accidental state changes
+- Used consistently across the application as the standard format for move representation
+
+## Game Logic Classes (game)
+
+### GameController
+The central coordinator and business logic hub that manages the complete game lifecycle:
+- Maintains references to the active board, both players, and current game state
+- Orchestrates turn-based gameplay flow between human and AI players
+- Processes move requests and validates them against game rules before execution
+- Integrates with GameRules to detect win conditions after each move
+- Handles board editing operations for advanced game scenarios and debugging
+- Manages persistence operations by coordinating with DatabaseManager for save/load functionality
+- Provides formatted board display methods specifically optimized for CLI interface
+- Tracks and updates game state transitions (IN_PROGRESS → WIN/DRAW conditions)
+- Implements error handling for invalid moves and exceptional conditions
+- Serves as a facade simplifying interactions between UI components and underlying game mechanics
+
+### GameRules
+The authoritative rule engine responsible for enforcing Gomoku victory conditions and game regulations:
+- Implements sophisticated algorithms to detect five consecutive stones in all directions:
+  * Horizontal lines (left-to-right)
+  * Vertical lines (top-to-bottom)
+  * Diagonal lines (top-left to bottom-right)
+  * Anti-diagonal lines (bottom-left to top-right)
+- Counts stones in both positive and negative directions from the last move position
+- Verifies that winning sequences consist of stones of the same color without interruption
+- Determines draw conditions when the board becomes completely filled with no winner
+- Validates move legality according to standard Gomoku tournament rules
+- Optimizes win checking by only examining areas around the most recent move
+- Provides extensibility for future rule modifications or variants
+
+### GameState
+An enumeration tracking the current status and outcome of the game session:
+- IN_PROGRESS: Game is actively being played with no winner yet determined
+- DRAW: Game ended with a full board and no player achieving five in a row
+- BLACK_WINS: Human player achieved five consecutive black stones and won the game
+- WHITE_WINS: AI player achieved five consecutive white stones and won the game
+- Used by GameController to determine appropriate responses to player actions
+- Influences UI behavior, such as displaying victory messages or disabling further moves
+
+## Player Classes (player)
+
+### Player (Abstract)
+An abstract base class establishing the contract and shared functionality for all player types:
+- Defines essential properties: player name (String) and assigned stone color (CellState)
+- Maintains a reference to the game board for move evaluation and strategy planning
+- Declares the abstract makeMove(Board board) method that all concrete players must implement
+- Provides standard getter methods for accessing player attributes
+- Implements toString() method for consistent player identification in logs and displays
+- Enforces proper initialization through constructor validation
+- Serves as the foundation for the Strategy pattern implementation
+
+### HumanPlayer
+A concrete player implementation designed to handle input from human users through various interfaces:
+- Accepts user input through Scanner object in CLI mode for coordinate entry
+- Integrates seamlessly with GUI mode where moves are generated through mouse events
+- Implements robust input validation to handle malformed or out-of-range coordinates
+- Provides user-friendly error messages for invalid move attempts
+- Converts 1-indexed user input (natural for humans) to 0-indexed internal coordinates
+- Handles special cases such as empty input, non-numeric values, and insufficient parameters
+- Returns null for invalid moves, allowing the controller to request new input
+- Supports both keyboard-based and mouse-based interaction patterns
+
+### AIPlayer
+A computer-controlled player implementation featuring intelligent move selection algorithms:
+- Employs pseudo-random selection from available valid moves for basic gameplay
+- Scans the entire board to identify empty cells eligible for stone placement
+- Implements fallback mechanisms to handle edge cases like full boards
+- Optimized for performance with efficient board scanning techniques
+- Designed to make legally valid moves that comply with Gomoku rules
+- Returns null when no valid moves are available (indicating a full board)
+- Provides consistent performance regardless of game progression stage
+- Serves as a baseline opponent that can be enhanced with more sophisticated algorithms
+
+## Database Classes (com.gomoku.database)
+
+### DatabaseManager
+A comprehensive database interface managing persistent storage operations for game states:
+- Establishes and maintains connection to embedded SQLite database for cross-platform compatibility
+- Initializes database schema with appropriate tables for storing board configurations
+- Implements serialization mechanisms to convert board states to storable string representations
+- Provides deserialization capabilities to reconstruct board states from stored data
+- Utilizes prepared statements exclusively to prevent SQL injection vulnerabilities
+- Implements the Singleton pattern to ensure consistent database access and resource management
+- Handles transaction management for atomic save/load operations
+- Provides error handling and logging for database-related exceptions
+- Supports named save slots for multiple game state preservation
+
+## User Interface Classes (ui)
+
+### SwingGUI
+A feature-rich graphical interface built using Java Swing for intuitive visual gameplay:
+- Renders an interactive 15x15 game board with responsive mouse click detection
+- Implements a comprehensive menu system with New Game and Exit options for game control
+- Features a dedicated control panel with save/load buttons for persistent game management
+- Displays real-time game status including current player turn and game state information
+- Renders visually distinct black and white stones with appropriate styling and positioning
+- Presents modal dialog notifications for game outcomes (win/loss/draw conditions)
+- Supports dynamic board resizing while maintaining aspect ratio and visual clarity
+- Implements event listeners for seamless user interaction and responsive feedback
+- Provides visual highlighting of recent moves for improved gameplay awareness
+
+### CommandInterface
+A text-based interface enabling gameplay through command-line interactions and keyboard input:
+- Processes a comprehensive set of user commands including play, edit, new, save, load, help, and quit
+- Renders the game board in ASCII format for clear visualization in terminal environments
+- Handles coordinate input validation with informative error messages for user guidance
+- Provides extensive help documentation explaining available commands and usage patterns
+- Manages the complete game flow in CLI mode with appropriate state transitions
+- Implements command history and input buffering for enhanced user experience
+- Supports both abbreviated and full command formats for user convenience
+- Provides clear prompts and feedback for all user interactions
+
+## Design Patterns Used
+
+1. Strategy Pattern: Player abstract class with HumanPlayer and AIPlayer concrete implementations allow interchangeable player behaviors without modifying the game controller
+2. Memento Pattern: Board and BoardMemento classes enable save/load functionality while preserving encapsulation and maintaining clean separation of concerns
+3. MVC Pattern: Clear separation between Model (Board and related classes), View (SwingGUI/CommandInterface), and Controller (GameController) promotes maintainability and testability
+4. Singleton Pattern: DatabaseManager implements singleton behavior to ensure efficient resource usage and consistent database access across the application

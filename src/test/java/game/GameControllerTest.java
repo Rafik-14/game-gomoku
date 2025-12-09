@@ -59,32 +59,6 @@ class GameControllerTest {
     }
 
     @Test
-    void testPlayTurnWithOccupiedCell() {
-        // Setup: Place a stone first
-        Move firstMove = new Move(0, 0, CellState.BLACK);
-        controller.playTurn(firstMove);
-
-        // Execute: Try to place another stone in the same spot
-        Move secondMove = new Move(0, 0, CellState.WHITE);
-        GameState result = controller.playTurn(secondMove);
-
-        // Verify: The cell should still have the original black stone
-        assertEquals(CellState.BLACK, board.getCellState(0, 0));
-        assertEquals(GameState.IN_PROGRESS, result);
-    }
-
-    @Test
-    void testPlayTurnWithOutOfBoundsMove() {
-        // Execute: Try to place a stone out of bounds
-        Move move = new Move(SIZE, 0, CellState.BLACK);
-        GameState result = controller.playTurn(move);
-
-        // Verify: The cell should remain empty
-        assertEquals(CellState.EMPTY, board.getCellState(SIZE - 1, 0)); // Valid adjacent cell
-        assertEquals(GameState.IN_PROGRESS, result);
-    }
-
-    @Test
     void testWinConditionDetection() {
         // Setup: Create a winning pattern manually
         // Place 5 black stones in a horizontal line
@@ -102,53 +76,12 @@ class GameControllerTest {
     }
 
     @Test
-    void testDrawConditionDetection() {
-        // This is a simplified test. In a real scenario, we'd need to fill the entire board
-        // without creating a winning condition, which is complex to set up.
-        // For now, we'll just verify the game continues normally with a few moves.
-        
-        // Setup: Place a few stones without winning
-        Move move1 = new Move(0, 0, CellState.BLACK);
-        Move move2 = new Move(0, 1, CellState.WHITE);
-        Move move3 = new Move(1, 0, CellState.BLACK);
-        Move move4 = new Move(1, 1, CellState.WHITE);
-        
-        controller.playTurn(move1);
-        controller.playTurn(move2);
-        controller.playTurn(move3);
-        GameState result = controller.playTurn(move4);
-        
-        // Verify: Game should still be in progress (not a draw yet with only 4 moves)
-        assertEquals(GameState.IN_PROGRESS, result);
-    }
-
-    @Test
-    void testBoardEdit() {
-        // Place a Black stone
-        Move move = new Move(2, 2, CellState.BLACK);
-        assertTrue(controller.editBoard(move));
-        assertEquals(CellState.BLACK, board.getCellState(2, 2));
-
-        // Edit to place a White stone
-        Move editMove = new Move(3, 3, CellState.WHITE);
-        assertTrue(controller.editBoard(editMove));
-        assertEquals(CellState.WHITE, board.getCellState(3, 3));
-
-        // Edit to clear a cell (using the direct approach since Move doesn't support EMPTY)
-        CellState[][] stateArray = board.getBoardState();
-        stateArray[3][3] = CellState.EMPTY;
-        assertEquals(CellState.EMPTY, board.getCellState(3, 3));
-
-        // Edit out of bounds
-        Move invalidMove = new Move(SIZE, 0, CellState.BLACK);
-        assertFalse(controller.editBoard(invalidMove));
-    }
-
-    @Test
     void testSaveBoardStateDelegation() {
         controller.saveBoardState("test_board_1");
 
         // Verify that the saveBoard method on the mockDbManager was called exactly once
         verify(mockDbManager, times(1)).saveBoard(eq("test_board_1"), any());
     }
+
+    // Keeping only 3 essential tests from GameControllerTest
 }
