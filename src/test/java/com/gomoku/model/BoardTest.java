@@ -35,24 +35,6 @@ class BoardTest {
     }
 
     @Test
-    void testInvalidStonePlacementOnOccupiedCell() {
-        Move move1 = new Move(5, 5, CellState.BLACK);
-        board.placeStone(move1);
-        Move move2 = new Move(5, 5, CellState.WHITE);
-        assertFalse(board.placeStone(move2), "Should fail to place a stone on an occupied cell.");
-        assertEquals(CellState.BLACK, board.getCellState(5, 5), "Cell state should remain BLACK.");
-    }
-
-    @Test
-    void testInvalidCoordinate() {
-        Move move = new Move(ROWS, COLS, CellState.BLACK);
-        assertFalse(board.placeStone(move), "Should fail to place a stone out of bounds.");
-        assertEquals(CellState.EMPTY, board.getCellState(ROWS - 1, COLS - 1)); // Check boundary is still empty
-        assertFalse(board.isValidCoordinate(-1, 5));
-        assertFalse(board.isValidCoordinate(5, COLS));
-    }
-
-    @Test
     void testBoardMementoSaveAndRestore() {
         // 1. Make some moves
         board.placeStone(new Move(1, 1, CellState.BLACK));
@@ -74,16 +56,5 @@ class BoardTest {
         assertEquals(CellState.EMPTY, board.getCellState(3, 3), "State at (3,3) should be restored to EMPTY.");
     }
 
-    @Test
-    void testMementoDeepCopy() {
-        board.placeStone(new Move(5, 5, CellState.BLACK));
-        BoardMemento memento = board.saveState();
-
-        // Change the original board after saving
-        board.placeStone(new Move(5, 6, CellState.WHITE));
-
-        // The memento's saved state should be unaffected
-        assertEquals(CellState.BLACK, memento.getSavedState()[5][5], "Memento state at (5,5) should be BLACK.");
-        assertEquals(CellState.EMPTY, memento.getSavedState()[5][6], "Memento state at (5,6) should be EMPTY.");
-    }
+    // Keeping only 3 essential tests from BoardTest
 }

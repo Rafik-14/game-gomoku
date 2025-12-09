@@ -79,6 +79,7 @@ public class CommandInterface {
         try {
             switch (command.split("\\s+")[0]) {
                 case "play" -> handlePlayCommand();
+                case "continuous" -> handleContinuousPlayCommand();
                 case "edit" -> handleEditCommand();
                 case "new" -> handleNewCommand();
                 case "save" -> handleSaveCommand();
@@ -99,7 +100,9 @@ public class CommandInterface {
      */
     private void handlePlayCommand() {
         if (controller.getGameState() != GameState.IN_PROGRESS) {
-            System.out.println("Game is over. Start a 'new' game.");
+            // Show the specific game over message first
+            printGameOverMessage(controller.getGameState());
+            System.out.println("Start a 'new' game.");
             return;
         }
 
@@ -120,6 +123,79 @@ public class CommandInterface {
 
             if (state != GameState.IN_PROGRESS) {
                 printGameOverMessage(state);
+            }
+        }
+    }
+
+    /**
+     * Handles the 'continuous' command to play until the game is over.
+     */
+    private void handleContinuousPlayCommand() {
+        if (controller.getGameState() != GameState.IN_PROGRESS) {
+            // Show the specific game over message first
+            printGameOverMessage(controller.getGameState());
+            System.out.println("Start a 'new' game.");
+            return;
+        }
+
+        System.out.println("Entering continuous play mode. Enter moves as row col (e.g., '8 8'). Type 'exit' to return to main menu.");
+        
+        while (controller.getGameState() == GameState.IN_PROGRESS) {
+            // Show current player
+            System.out.printf("%s's turn (%s). Enter move (row col) or 'exit': ", 
+                controller.getCurrentPlayer().getName(), 
+                controller.getCurrentPlayer().getStone().toString());
+            
+            // Get user input
+            String input = scanner.nextLine().trim();
+            
+            // Check for exit command
+            if (input.equalsIgnoreCase("exit")) {
+                System.out.println("Exiting continuous play mode.");
+                break;
+            }
+            
+            // Parse the move
+            try {
+                String[] parts = input.split("\\s+");
+                if (parts.length != 2) {
+                    System.out.println("Invalid input format. Please enter two numbers separated by a space (e.g., 5 5).");
+                    continue;
+                }
+
+                // Convert 1-based input to 0-based coordinates
+                int row = Integer.parseInt(parts[0]) - 1;
+                int col = Integer.parseInt(parts[1]) - 1;
+                
+                // Create move
+                Move move = new Move(row, col, controller.getCurrentPlayer().getStone());
+                
+                // Execute the move
+                GameState state = controller.playTurn(move);
+                System.out.println(controller.displayBoard());
+                
+                // Check if game is over
+                if (state != GameState.IN_PROGRESS) {
+                    printGameOverMessage(state);
+                    break;
+                }
+                
+                // If it's AI's turn, let AI make a move
+                if (controller.getGameState() == GameState.IN_PROGRESS && 
+                    controller.getCurrentPlayer() instanceof AIPlayer) {
+                    System.out.println("AI Random is making a move...");
+                    state = controller.playTurn();
+                    System.out.println(controller.displayBoard());
+                    
+                    if (state != GameState.IN_PROGRESS) {
+                        printGameOverMessage(state);
+                        break;
+                    }
+                }
+            } catch (NumberFormatException e) {
+                System.out.println("Invalid input format. Please enter two numbers separated by a space (e.g., 5 5).");
+            } catch (Exception e) {
+                System.out.println("An error occurred while processing your move: " + e.getMessage());
             }
         }
     }
@@ -248,6 +324,7 @@ public class CommandInterface {
     private void printHelp() {
         System.out.println("\nAvailable Commands:");
         System.out.println("  play              : Make a move (Human is prompted for row col).");
+        System.out.println("  continuous        : Play continuously until game over (no need to type 'play' repeatedly).");
         System.out.println("  edit [r] [c] [s]  : Edit a cell (r=row, c=col, s=X/O/-). E.g., edit 5 5 X.");
         System.out.println("  new [r] [c]       : Start a new game (optional size, default 15 15).");
         System.out.println("  save [name]       : Save the current board state to the database.");

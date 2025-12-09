@@ -185,13 +185,13 @@ public class SwingGUI extends JFrame {
             String message = "";
             switch (controller.getGameState()) {
                 case BLACK_WINS:
-                    message = "Game Over: Human (X) Wins!";
+                    message = "GAME OVER: Human (X) WINS!";
                     break;
                 case WHITE_WINS:
-                    message = "Game Over: AI (O) Wins!";
+                    message = "GAME OVER: AI (O) WINS!";
                     break;
                 case DRAW:
-                    message = "Game Over: Draw!";
+                    message = "GAME OVER: DRAW!";
                     break;
             }
             statusLabel.setText(message);
@@ -216,8 +216,9 @@ public class SwingGUI extends JFrame {
         boardPanel.updateBoard();
         updateStatus();
         
-        // Check if game is still in progress after human move
+        // Check if game ended after human move
         if (state != GameState.IN_PROGRESS) {
+            showGameOverMessage(state);
             return;
         }
         
@@ -233,11 +234,32 @@ public class SwingGUI extends JFrame {
                     GameState aiState = controller.playTurn();
                     boardPanel.updateBoard();
                     updateStatus();
+                    if (aiState != GameState.IN_PROGRESS) {
+                        showGameOverMessage(aiState);
+                    }
                 });
                 timer.setRepeats(false);
                 timer.start();
             });
         }
+    }
+    
+    private void showGameOverMessage(GameState state) {
+        String message = "";
+        switch (state) {
+            case BLACK_WINS:
+                message = "GAME OVER: Human (X) WINS!";
+                break;
+            case WHITE_WINS:
+                message = "GAME OVER: AI (O) WINS!";
+                break;
+            case DRAW:
+                message = "GAME OVER: DRAW!";
+                break;
+            default:
+                return; // Not a game ending state
+        }
+        JOptionPane.showMessageDialog(this, message, "Game Over", JOptionPane.INFORMATION_MESSAGE);
     }
     
     class BoardPanel extends JPanel {

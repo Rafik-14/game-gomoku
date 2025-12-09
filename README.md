@@ -1,29 +1,23 @@
 # Gomoku Game
 
-A Java implementation of the classic Gomoku (Five in a Row) game with GUI interface.
+A Java implementation of the classic Gomoku (Five in a Row) game with both GUI and CLI interfaces.
 
 ## Prerequisites
 
 - Java 17 or higher
-- Maven (will be downloaded during setup)
+- Maven (install via Maven wrapper or system installation)
 
-## Setup
+## Maven Commands
 
-1. Run `essential-executables/download-maven.bat` to download and install Maven
-2. Run `essential-executables/run-game.bat` to start the game
-
-## Running Tests
-
+### Setup and Build
 ```bash
-# Using Maven directly (after Maven is installed)
+# Compile the source code
+mvn compile
+
+# Run all unit tests
 mvn test
-```
 
-## Building the Project
-
-To build a standalone JAR file with all dependencies:
-```bash
-# Using Maven (after Maven is installed)
+# Build executable JAR files
 mvn package
 ```
 
@@ -35,22 +29,17 @@ This will create JAR files in the `target` directory:
 
 ### GUI Mode:
 ```bash
-# Using the batch file
-essential-executables/run-game.bat
-
-# Or using Java directly (after building)
+# Using Java directly (after building with mvn package)
 java -jar target/gomoku-game-1.0-SNAPSHOT-jar-with-dependencies.jar gui
 ```
 
 ### CLI Mode:
 ```bash
-# Using Java directly (after building)
+# Using Java directly (after building with mvn package)
 java -jar target/gomoku-game-1.0-SNAPSHOT-jar-with-dependencies.jar
 ```
 
-## Quick Start Commands
-
-Here are the exact steps to start playing from the command prompt:
+## Quick Start
 
 1. Open Command Prompt
 2. Navigate to your project directory:
@@ -58,48 +47,43 @@ Here are the exact steps to start playing from the command prompt:
    cd c:\Users\ksant\IdeaProjects\gomoku-game
    ```
 
-3. Download and Install Maven
+3. Build the Project
    ```cmd
-   essential-executables\download-maven.bat
+   mvn package
    ```
 
-4. Compile the Project
+4. Run the Game
    ```cmd
-   tools\apache-maven-3.9.6\bin\mvn compile
+   # For GUI mode
+   java -jar target/gomoku-game-1.0-SNAPSHOT-jar-with-dependencies.jar gui
+   
+   # For CLI mode
+   java -jar target/gomoku-game-1.0-SNAPSHOT-jar-with-dependencies.jar
    ```
-
-5. Create the Executable JAR
-   ```cmd
-   tools\apache-maven-3.9.6\bin\mvn package
-   ```
-
-6. Run the Game
-   ```cmd
-   essential-executables\run-game.bat
-   ```
-
-Or run directly with Java:
-```cmd
-java -jar target/gomoku-game-1.0-SNAPSHOT-jar-with-dependencies.jar gui
-```
 
 ## Game Features
 
 - Human vs AI gameplay
 - Save/load board states to SQLite database
 - GUI interface with visual board
+- CLI interface for command-line interaction
 - Win detection in all directions
 - Board editing capabilities
 
 ## How to Play
 
-1. Run the game using `essential-executables/run-game.bat`
-2. In GUI mode, click on the board to place your stones
+### GUI Mode
+1. Run the game using the GUI command above
+2. Click on the board to place your stones
 3. The first player to get five stones in a row (horizontally, vertically, or diagonally) wins!
+
+### CLI Mode
+1. Run the game using the CLI command above
+2. Follow the on-screen instructions to play
+3. Use commands like "play", "continuous", "help", "save", "load", etc.
 
 ## Project Structure
 
 This repository contains only the source code and essential files. Large dependencies and compiled files are not included and will be downloaded/built when needed:
 - Source code in `src/` directory
 - Maven configuration in `pom.xml`
-- Essential executables in `essential-executables/` directory
